@@ -427,9 +427,9 @@
         "Supplementary dashboard option; not part of the paper\u2019s 7-method combinations."
       ]
     },
-    "PIVW8_comb": {
-      "label": "PIVW-8 combination",
-      "full_name": "Pointwise inverse-variance weighting of the 7 top-tier methods plus CGWL-WMOLC-ADCP",
+    "PIVW9_comb": {
+      "label": "PIVW-9 combination",
+      "full_name": "Pointwise inverse-variance weighting of the 7 top-tier methods plus CGWL-WMOLC-ADCP and GWI total (SR15)",
       "warming_type": "realized",
       "primary_url": "https://doi.org/10.5808/GI.2016.14.4.173",
       "references": [
@@ -458,9 +458,45 @@
       "implementation_repository_url": "https://github.com/jnickla1/Thorne_15",
       "preprint_url": "https://essd.copernicus.org/preprints/essd-2025-825/",
       "preprint_section": "4.6.3",
-      "evidence": "Same weighting as the PIVW combination, with CGWL-WMOLC-ADCP added as an eighth method.",
+      "evidence": "Same weighting as the PIVW combination, with CGWL-WMOLC-ADCP and GWI total (SR15) added as eighth and ninth methods.",
       "notes": [
         "Supplementary dashboard option; the main PIVW combination uses 7 methods."
+      ]
+    },
+    "GWI_tot_SR15": {
+      "label": "Global Warming Index (total, SR15)",
+      "full_name": "Global Warming Index total warming, SR15 attribution set-up (bias offset kept)",
+      "warming_type": "realized",
+      "primary_url": "https://doi.org/10.1038/s41598-017-14828-5",
+      "references": [
+        {
+          "label": "Haustein et al., 2017",
+          "title": "A real-time Global Warming Index",
+          "url": "https://doi.org/10.1038/s41598-017-14828-5",
+          "doi": "10.1038/s41598-017-14828-5",
+          "verified_url": "https://ora.ox.ac.uk/objects/uuid%3Aa990e2fe-a63f-4685-88f8-71107643d4a4"
+        },
+        {
+          "label": "Global Warming Index code",
+          "title": "Global Warming Index",
+          "url": "https://github.com/tristramwalsh/global-warming-index",
+          "doi": null,
+          "verified_url": "https://github.com/tristramwalsh/global-warming-index"
+        },
+        {
+          "label": "Betts et al., 2023",
+          "title": "Approaching 1.5 \u00b0C: how will we know we\u2019ve reached this crucial warming mark?",
+          "url": "https://doi.org/10.1038/d41586-023-03775-z",
+          "doi": "10.1038/d41586-023-03775-z",
+          "verified_url": "https://www.nature.com/articles/d41586-023-03775-z"
+        }
+      ],
+      "implementation_repository_url": "https://github.com/jnickla1/Thorne_15",
+      "preprint_url": "https://essd.copernicus.org/preprints/essd-2025-825/",
+      "preprint_section": "4.4.4.1; Table 4",
+      "evidence": "Local reader selects the Tot component from GWI CGWL outputs. GWI repository documents CGWL averaging and Tot = GHG + OHF + Nat.",
+      "notes": [
+        "Supplementary dashboard option; passes the historical evaluation (RMS 0.058 \u00b0C) but is not one of the 7 methods."
       ]
     }
   },

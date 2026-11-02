@@ -233,23 +233,44 @@
   {
     "baseline": "rpi",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "raw",
-    "file": "rpi_real__PIVW8_comb__raw.png"
+    "file": "rpi_real__GWI_tot_SR15__raw.png"
   },
   {
     "baseline": "rpi",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "smoothed",
-    "file": "rpi_real__PIVW8_comb__smoothed.png"
+    "file": "rpi_real__GWI_tot_SR15__smoothed.png"
   },
   {
     "baseline": "rpi",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "centered20",
-    "file": "rpi_real__PIVW8_comb__centered20.png"
+    "file": "rpi_real__GWI_tot_SR15__centered20.png"
+  },
+  {
+    "baseline": "rpi",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "raw",
+    "file": "rpi_real__PIVW9_comb__raw.png"
+  },
+  {
+    "baseline": "rpi",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "smoothed",
+    "file": "rpi_real__PIVW9_comb__smoothed.png"
+  },
+  {
+    "baseline": "rpi",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "centered20",
+    "file": "rpi_real__PIVW9_comb__centered20.png"
   },
   {
     "baseline": "rpi",
@@ -569,23 +590,44 @@
   {
     "baseline": "satcal",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "raw",
-    "file": "satcal_real__PIVW8_comb__raw.png"
+    "file": "satcal_real__GWI_tot_SR15__raw.png"
   },
   {
     "baseline": "satcal",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "smoothed",
-    "file": "satcal_real__PIVW8_comb__smoothed.png"
+    "file": "satcal_real__GWI_tot_SR15__smoothed.png"
   },
   {
     "baseline": "satcal",
     "goal": "real",
-    "method": "PIVW8_comb",
+    "method": "GWI_tot_SR15",
     "background": "centered20",
-    "file": "satcal_real__PIVW8_comb__centered20.png"
+    "file": "satcal_real__GWI_tot_SR15__centered20.png"
+  },
+  {
+    "baseline": "satcal",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "raw",
+    "file": "satcal_real__PIVW9_comb__raw.png"
+  },
+  {
+    "baseline": "satcal",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "smoothed",
+    "file": "satcal_real__PIVW9_comb__smoothed.png"
+  },
+  {
+    "baseline": "satcal",
+    "goal": "real",
+    "method": "PIVW9_comb",
+    "background": "centered20",
+    "file": "satcal_real__PIVW9_comb__centered20.png"
   },
   {
     "baseline": "satcal",
