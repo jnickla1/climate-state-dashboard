@@ -1,0 +1,22 @@
+{
+  "title": "Climate state dashboard",
+  "upload_type": "software",
+  "description": "<p>Archival snapshot of the interactive Climate state dashboard accompanying the paper <em>How well can we quantify when 1.5°C of global warming has been exceeded?</em> The package includes the static HTML, CSS and JavaScript website, bundled Plotly library, language resources, scientific data downloads and figures needed to run the archived dashboard locally.</p><p>The application and data are preserved from deployed GitHub commit 7179bc8cb8a35e5c1e640824ce4f68010444785e (2 November 2026; observations through 2025). This archival release adds citation, license and local-running documentation without changing the application or numerical results. See ARCHIVE_README.txt for reproduction instructions and provenance.</p><p>The MIT license applies to John Matthew Nicklas's original dashboard code and documentation. Third-party libraries and scientific data and figures retain their existing rights and attribution requirements.</p>",
+  "creators": [
+    {
+      "name": "Nicklas, John Matthew",
+      "affiliation": "Brown University",
+      "orcid": "0000-0001-6750-8085"
+    }
+  ],
+  "version": "v1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["global warming", "climate dashboard", "global mean temperature", "anthropogenic warming", "1.5 degrees Celsius"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/jnickla1/climate-state-dashboard", "relation": "isSupplementTo"},
+    {"identifier": "https://jnickla1.github.io/climate-state-dashboard/", "relation": "isVersionOf"},
+    {"identifier": "https://doi.org/10.5194/essd-2025-825", "relation": "isSupplementTo", "resource_type": "publication-preprint"},
+    {"identifier": "https://doi.org/10.5281/zenodo.23568301", "relation": "references", "resource_type": "dataset"}
+  ]
+}

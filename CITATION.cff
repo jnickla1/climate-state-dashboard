@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo DOI for this archived dashboard release once published."
+type: software
+title: "Climate state dashboard"
+version: "v1.0.0"
+authors:
+  - family-names: Nicklas
+    given-names: John Matthew
+    affiliation: Brown University
+    orcid: "https://orcid.org/0000-0001-6750-8085"
+repository-code: "https://github.com/jnickla1/climate-state-dashboard"
+url: "https://jnickla1.github.io/climate-state-dashboard/"
+license: MIT
+abstract: "Interactive dashboard for realised and anthropogenic global warming, archived with its static website, bundled plotting library, language resources, data downloads and figures. The original dashboard code is MIT licensed; third-party material retains its existing terms."
+keywords:
+  - global warming
+  - climate dashboard
+  - global mean temperature
+  - anthropogenic warming
